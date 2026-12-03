@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toneo 隐私政策 · Privacy Policy</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mut:#6e6e73;--line:#e5e5ea;--acc:#111}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--mut:#a1a1a6;--line:#2c2c2e;--acc:#fff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 80px}
+nav{display:flex;gap:8px;margin-bottom:24px}
+nav a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font-size:14px}
+nav a.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+h1{font-size:28px;margin:0 0 8px} h2{font-size:20px;margin:36px 0 8px}
+a{color:inherit} table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top} th{background:color-mix(in srgb,var(--line) 50%,transparent)}
+section[hidden]{display:none}
+</style></head><body><main>
+<nav><a href="#zh" id="t-zh">中文</a><a href="#en" id="t-en">English</a></nav>
+<section id="zh" lang="zh-CN"><h1>Toneo 隐私政策</h1>
+<p><strong>生效日期：2026 年 12 月 1 日</strong></p>
+<h2>引言</h2>
+<p>本隐私政策（以下简称「本政策」）说明 Toneo（以下简称「我们」）在您使用 Toneo iOS 应用程序、Toneo 键盘扩展及实时活动（灵动岛与锁定屏幕）（以下合称「本服务」）时，如何收集、使用、传输、存储和保护您的个人信息，以及您所享有的相关权利。</p>
+<p>请您在使用本服务前仔细阅读并充分理解本政策。您开始使用或继续使用本服务，即表示您已阅读并同意本政策的全部内容。</p>
+<ul>
+<li><strong>适用范围</strong>：本政策适用于本服务。本服务中可能包含的第三方服务，适用其各自的隐私政策。</li>
+<li><strong>账号</strong>：本服务不设账号体系，无需注册或登录，我们不收集您的姓名、电子邮箱地址或电话号码。</li>
+</ul>
+<p><strong>核心原则</strong>：我们仅在您主动使用相关功能时处理您的聊天内容，截图在处理完成后即予丢弃；聊天文字等文本内容会记入服务器日志，并在 30 日内删除；您的个人资料与 Toneo 记忆仅保存在您的设备上。</p>
+<h2>一、我们收集和使用的个人信息</h2>
+<p>我们仅为实现下列功能收集和使用您的个人信息，且均以您的主动操作为前提。</p>
+<table>
+<thead>
+<tr>
+<th>信息类型</th>
+<th>收集情形</th>
+<th>使用目的</th>
+<th>是否传输至设备以外</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>屏幕截图</td>
+<td>您通过「轻点背面」触发「读取」时，截取当前屏幕</td>
+<td>识别聊天内容并生成摘要</td>
+<td>是。经压缩后传输至我们的服务器，并转交 Google Gemini 处理；截图不会存入您的相册</td>
+</tr>
+<tr>
+<td>聊天文字</td>
+<td>同上，由您的设备在本地识别</td>
+<td>生成摘要和回复时作为上下文</td>
+<td>是，随请求传输</td>
+</tr>
+<tr>
+<td>指令内容</td>
+<td>您在 Toneo 键盘「指令」输入框中输入并发送时</td>
+<td>生成英文回复；更新 Toneo 记忆</td>
+<td>是</td>
+</tr>
+<tr>
+<td>您主动上传的聊天截图</td>
+<td>您在应用首页选择「上传消息截图」并确认时</td>
+<td>学习您的表达习惯与常用语</td>
+<td>截图本身不离开设备，仅传输在设备上识别出的文字</td>
+</tr>
+<tr>
+<td>个人资料与 Toneo 记忆（中文名、英文名、学校、常用语、近期事项、写作习惯等）</td>
+<td>由您填写，或由本服务根据上述内容整理</td>
+<td>使生成的回复更符合您的身份与表达习惯</td>
+<td>仅在生成回复与摘要时传输其中您允许使用的部分</td>
+</tr>
+<tr>
+<td>设备标识符（iOS identifierForVendor）</td>
+<td>每次向服务器发送请求时</td>
+<td>按设备限制请求频率，防止服务被滥用</td>
+<td>是。仅用于频率限制，不与您的身份相关联</td>
+</tr>
+</tbody>
+</table>
+<p>我们<strong>不会</strong>收集以下信息：通讯录、精确或大致位置、照片图库（您主动选择上传的截图除外）、麦克风、广告标识符（IDFA），以及您在「指令」输入框以外通过 Toneo 键盘输入的任何内容（详见第四条）。</p>
+<h2>二、个人信息的处理方式与第三方</h2>
+<p><strong>2.1 处理流程</strong>。屏幕截图、聊天文字及指令内容经加密传输至我们的服务器，由服务器转交 Google Gemini 模型处理，处理结果返回至您的设备。我们的服务器仅在处理单次请求期间接触上述内容，截图在处理完成后即予丢弃，不写入数据库或日志；聊天文字等文本内容会记入服务器日志，保留期限不超过 30 日（见第 2.3 条）。</p>
+<p><strong>2.2 处理时机</strong>。上述传输仅在以下情形发生：您触发「读取」；您在「指令」输入框中发送指令；您在首页上传聊天截图；您打开应用时存在待更新的 Toneo 记忆内容。本服务不会在后台自行读取您的屏幕。</p>
+<p><strong>2.3 第三方服务提供商</strong>。为提供本服务，我们委托以下第三方处理您的个人信息：</p>
+<table>
+<thead>
+<tr>
+<th>第三方</th>
+<th>提供的服务</th>
+<th>涉及的信息</th>
+<th>数据处理规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google LLC（<a href="https://ai.google.dev/terms">Gemini API</a>）</td>
+<td>生成聊天摘要、回复及 Toneo 记忆</td>
+<td>屏幕截图、聊天文字、指令内容、Toneo 记忆中允许使用的部分</td>
+<td>我们使用 Gemini API 付费服务。依据 Google 条款，付费服务的输入与输出不用于改进 Google 产品或训练模型；Google 仅为检测滥用行为及履行法定义务保留相关记录，期限不超过 55 日（<a href="https://aistudio.google.com/docs/usage-policies">使用政策</a>）；经安全系统标记的内容可能由 Google 授权人员审查</td>
+</tr>
+<tr>
+<td>Vercel Inc.</td>
+<td>托管我们的服务器</td>
+<td>请求内容经其网络传输；网络连接所必需的 IP 地址等信息</td>
+<td>服务器日志记录请求的技术信息（请求时间、IP 地址、设备标识符、所调用的接口及处理结果）以及请求中的文本内容（如聊天文字），不包含截图，保留期限不超过 30 日</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.4 请求中的其他信息</strong>。每次请求还包含设备标识符（用于频率限制）、应用密钥（用于验证请求来自本应用）及网络连接本身携带的 IP 地址。上述信息会记录在服务器日志中，保留期限不超过 30 日，期满自动删除。我们不使用上述信息识别您的身份。</p>
+<p><strong>2.5 我们的承诺</strong>。我们不会出售、出租或以其他方式向第三方提供您的个人信息（上述受托处理除外）；不展示广告，不进行跨应用追踪，不接入第三方统计或广告 SDK；不将您的内容用于模型训练。如法律法规要求或为配合司法、行政机关依法提出的要求，我们将在法律允许的范围内处理。</p>
+<h2>三、个人信息的存储地点与期限</h2>
+<p>除第 2.3、2.4 条所述的服务器日志（含聊天文字等文本内容，不含截图，保留不超过 30 日）外，我们的服务器不存储您的个人信息。下列信息仅存储在您的设备上，卸载应用时一并删除。</p>
+<table>
+<thead>
+<tr>
+<th>信息</th>
+<th>存储期限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>个人资料与 Toneo 记忆</td>
+<td>至您删除为止；由本服务整理的内容在长期未被再次提及时自动删除</td>
+</tr>
+<tr>
+<td>用于学习的聊天文字（来自「读取」及您上传的截图）</td>
+<td>最长约 90 日，合计不超过 3,000 行，超出部分按时间顺序自动删除</td>
+</tr>
+<tr>
+<td>您在「指令」输入框中输入的内容</td>
+<td>完成 Toneo 记忆更新后即删除；暂停学习期间不保存</td>
+</tr>
+<tr>
+<td>最近一次「读取」的结果</td>
+<td>供键盘使用约 2 分钟；摘要约 15 分钟后自灵动岛移除</td>
+</tr>
+</tbody>
+</table>
+<h2>四、键盘扩展与「允许完全访问」权限</h2>
+<p><strong>4.1 权限用途</strong>。依据 iOS 的规定，第三方键盘须在您开启「允许完全访问」后方可访问网络及与其所属应用共享数据。Toneo 键盘仅将该权限用于：（1）将您的指令发送至服务器以生成回复；（2）读取应用中的 Toneo 记忆及最近一次「读取」的结果。</p>
+<p><strong>4.2 不记录您的输入</strong>。您通过 Toneo 键盘在任何输入框中直接输入的内容（包括拼音输入），仅在您的设备上处理，不会被传输或保存。仅您在 Toneo「指令」输入框中输入并主动发送的内容会被传输，用途见第一条。</p>
+<p><strong>4.3 输入框内容</strong>。生成回复时，键盘会读取当前输入框中的已有文字，仅用于将回复插入正确位置，该文字不会被传输。</p>
+<p><strong>4.4 安全输入</strong>。在密码等安全输入框中，iOS 会自动切换至系统键盘，Toneo 键盘无法获取相关内容。</p>
+<h2>五、您的权利</h2>
+<p>您可通过以下方式行使对个人信息的查阅、更正、删除等权利：</p>
+<ol>
+<li><strong>查阅与更正</strong>：在「个人信息 / 记忆」页面及「查看记忆」中，查看并修改您的个人资料和每一条 Toneo 记忆。</li>
+<li><strong>删除</strong>：逐条删除 Toneo 记忆，已删除的内容不会被再次记录；在「学习来源」中删除保存的聊天；或使用「清除全部 Toneo 记忆」，删除本服务整理的全部内容及保存的聊天（您自行填写或确认的内容除外）。</li>
+<li><strong>撤回同意</strong>：开启「暂停学习」后，本服务不再保存聊天内容或更新 Toneo 记忆；关闭「轻点背面」或删除 Toneo 快捷指令后，本服务不再截取屏幕；关闭「允许完全访问」后，键盘不再连接网络。</li>
+<li><strong>注销</strong>：卸载本应用即删除存储在设备上的全部信息。服务器日志中的信息（含聊天文字）将在 30 日内自动删除。</li>
+</ol>
+<p>如您需要行使其他法定权利或有任何疑问，请按第十条所列方式联系我们。</p>
+<h2>六、信息安全</h2>
+<p>我们采取符合业界标准的措施保护您的个人信息：</p>
+<ul>
+<li>应用与服务器之间的全部通信均采用 HTTPS 加密传输。</li>
+<li>服务器接口需验证应用密钥，并按设备限制请求频率，防止被他人滥用。</li>
+<li>设备上保存的聊天文件启用 iOS 数据保护，设备锁定时无法读取。</li>
+</ul>
+<p>尽管如此，互联网环境并非绝对安全。如发生个人信息安全事件，我们将按照法律法规的要求及时告知您。</p>
+<h2>七、未成年人保护</h2>
+<p>本服务仅面向年满 18 周岁的用户。如您未满 18 周岁，请勿使用本服务。我们不会故意收集未成年人的个人信息。</p>
+<h2>八、跨境传输</h2>
+<p>我们的服务器及 Google 的服务器可能位于美国或其他国家和地区。您使用「读取」、生成回复及 Toneo 记忆等功能时，第一条所述信息将被传输至上述国家和地区进行处理。我们将确保此类传输仅限于提供本服务所必需的范围，并采取本政策所述的保护措施。</p>
+<h2>九、本政策的更新</h2>
+<p>我们可能适时修订本政策。修订后的政策将在本页面发布，并更新生效日期。如修订涉及个人信息处理目的、方式或范围的重大变更，我们将在应用内以显著方式通知您。</p>
+<h2>十、联系我们</h2>
+<p>如您对本政策有任何疑问、意见或建议，或需要行使您的个人信息权利，请通过以下方式与我们联系，我们将在 15 个工作日内答复：</p>
+<table>
+<thead>
+<tr>
+<th>开发者</th>
+<th>电子邮箱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jack Lyu</td>
+<td>qinzhelu8@gmail.com</td>
+</tr>
+<tr>
+<td>Yiqing Xie</td>
+<td>yiqingxie830@gmail.com</td>
+</tr>
+<tr>
+<td>Tim Li</td>
+<td>litiran2012@outlook.com</td>
+</tr>
+</tbody>
+</table></section>
+<section id="en" lang="en" hidden><h1>Toneo Privacy Policy</h1>
+<p><strong>Effective date: December 1, 2026</strong></p>
+<h2>Introduction</h2>
+<p>This Privacy Policy ("Policy") explains how Toneo ("we", "us") collects, uses, transfers, stores and protects your personal information when you use the Toneo iOS app, the Toneo keyboard extension and Live Activities (Dynamic Island and Lock Screen) (together, the "Service"), and the rights you have.</p>
+<p>Please read this Policy carefully before using the Service. By starting or continuing to use the Service, you confirm that you have read and agree to this Policy.</p>
+<ul>
+<li><strong>Scope</strong>: This Policy applies to the Service. Any third-party services that may be included in the Service are governed by their own privacy policies.</li>
+<li><strong>Accounts</strong>: The Service has no account system and requires no sign-up or sign-in. We do not collect your name, email address or phone number.</li>
+</ul>
+<p><strong>Core principles</strong>: We process your chat content only when you actively use the relevant feature. Screenshots are discarded once processing completes. Text content such as chat text is recorded in server logs and deleted within 30 days. Your profile and Toneo Memory are stored only on your device.</p>
+<h2>1. Personal information we collect and use</h2>
+<p>We collect and use personal information only to provide the features below, and always in response to an action you take.</p>
+<table>
+<thead>
+<tr>
+<th>Type of information</th>
+<th>When it is collected</th>
+<th>Purpose</th>
+<th>Leaves your device?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screenshot</td>
+<td>When you trigger "Read" with Back Tap, the current screen is captured</td>
+<td>Recognize the chat and generate a summary</td>
+<td>Yes. It is compressed, sent to our server and passed to Google Gemini for processing. It is not saved to your photo library</td>
+</tr>
+<tr>
+<td>Chat text</td>
+<td>Same as above, recognized locally on your device</td>
+<td>Context for summaries and replies</td>
+<td>Yes, sent with the request</td>
+</tr>
+<tr>
+<td>Instructions</td>
+<td>When you type and send an instruction in the Toneo keyboard's "Instruction" field</td>
+<td>Generate an English reply; update Toneo Memory</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Chat screenshots you upload</td>
+<td>When you choose "Upload message screenshots" on the home screen and confirm</td>
+<td>Learn your writing style and common phrases</td>
+<td>The screenshot never leaves your device; only the text recognized on the device is sent</td>
+</tr>
+<tr>
+<td>Profile and Toneo Memory (Chinese name, English name, school, common phrases, recent events, writing habits, etc.)</td>
+<td>Entered by you, or compiled by the Service from the content above</td>
+<td>Make replies fit who you are and how you write</td>
+<td>Only the parts you allow are sent when generating replies and summaries</td>
+</tr>
+<tr>
+<td>Device identifier (iOS identifierForVendor)</td>
+<td>With every request to our server</td>
+<td>Per-device rate limiting to prevent abuse</td>
+<td>Yes. Used only for rate limiting and not linked to your identity</td>
+</tr>
+</tbody>
+</table>
+<p>We do <strong>not</strong> collect: contacts, precise or approximate location, your photo library (other than screenshots you choose to upload), microphone, the advertising identifier (IDFA), or anything you type with the Toneo keyboard outside the "Instruction" field (see Section 4).</p>
+<h2>2. How your information is processed and third parties</h2>
+<p><strong>2.1 Processing flow.</strong> Screenshots, chat text and instructions are sent over an encrypted connection to our server, which passes them to Google's Gemini model and returns the result to your device. Our server handles this content only while processing a single request. Screenshots are discarded once processing completes and are never written to a database or log. Text content such as chat text is recorded in server logs and kept for no more than 30 days (see 2.3).</p>
+<p><strong>2.2 When processing happens.</strong> These transfers happen only when you trigger "Read", send an instruction in the "Instruction" field, upload chat screenshots on the home screen, or open the app while a Toneo Memory update is pending. The Service never reads your screen in the background.</p>
+<p><strong>2.3 Third-party service providers.</strong> We engage the following providers to process personal information on our behalf:</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Service</th>
+<th>Information involved</th>
+<th>Data handling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google LLC (<a href="https://ai.google.dev/terms">Gemini API</a>)</td>
+<td>Generating chat summaries, replies and Toneo Memory</td>
+<td>Screenshots, chat text, instructions, permitted parts of Toneo Memory</td>
+<td>We use the paid Gemini API. Under Google's terms, paid-service inputs and outputs are not used to improve Google products or train models. Google keeps records only to detect abuse and meet legal obligations, for up to 55 days (<a href="https://aistudio.google.com/docs/usage-policies">usage policies</a>). Content flagged by safety systems may be reviewed by authorized Google personnel</td>
+</tr>
+<tr>
+<td>Vercel Inc.</td>
+<td>Hosting our server</td>
+<td>Request content passes through its network; information needed for the connection, such as IP address</td>
+<td>Server logs record technical information about each request (time, IP address, device identifier, endpoint and result) and the text content of the request (such as chat text), but not screenshots. Logs are kept for no more than 30 days</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2.4 Other information in requests.</strong> Each request also carries a device identifier (for rate limiting), an app key (to verify the request comes from this app) and the IP address inherent to the network connection. These are recorded in server logs, kept for no more than 30 days and then deleted automatically. We do not use them to identify you.</p>
+<p><strong>2.5 Our commitments.</strong> We do not sell, rent or otherwise provide your personal information to third parties (other than the processing described above). We show no ads, do no cross-app tracking, and include no third-party analytics or advertising SDKs. We do not use your content to train models. Where required by law, or in response to lawful requests from judicial or administrative authorities, we will act to the extent permitted by law.</p>
+<h2>3. Where and how long information is stored</h2>
+<p>Apart from the server logs described in 2.3 and 2.4 (which include text such as chat text but not screenshots, and are kept for no more than 30 days), our server does not store your personal information. The following is stored only on your device and is deleted when you uninstall the app.</p>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Profile and Toneo Memory</td>
+<td>Until you delete it. Items compiled by the Service are removed automatically if not mentioned again for a long time</td>
+</tr>
+<tr>
+<td>Chat text kept for learning (from "Read" and uploaded screenshots)</td>
+<td>Up to about 90 days and no more than 3,000 lines in total; older lines are removed automatically</td>
+</tr>
+<tr>
+<td>What you type in the "Instruction" field</td>
+<td>Deleted once Toneo Memory has been updated; not kept while learning is paused</td>
+</tr>
+<tr>
+<td>Result of the latest "Read"</td>
+<td>Available to the keyboard for about 2 minutes; the summary leaves the Dynamic Island after about 15 minutes</td>
+</tr>
+</tbody>
+</table>
+<h2>4. The keyboard extension and "Allow Full Access"</h2>
+<p><strong>4.1 Why it is needed.</strong> iOS requires third-party keyboards to have "Allow Full Access" turned on before they can use the network or share data with their containing app. The Toneo keyboard uses this permission only to (1) send your instruction to our server to generate a reply, and (2) read Toneo Memory and the latest "Read" result from the app.</p>
+<p><strong>4.2 We do not log your typing.</strong> Anything you type directly into any text field with the Toneo keyboard (including Pinyin input) is processed only on your device and is never sent or saved. Only content you type in Toneo's "Instruction" field and choose to send is transmitted, for the purposes in Section 1.</p>
+<p><strong>4.3 Text in the field.</strong> When generating a reply, the keyboard reads the text already in the current field only to insert the reply in the right place. That text is not sent.</p>
+<p><strong>4.4 Secure fields.</strong> In password and other secure fields, iOS switches to the system keyboard automatically, so the Toneo keyboard cannot access that content.</p>
+<h2>5. Your rights</h2>
+<p>You can access, correct and delete your personal information as follows:</p>
+<ol>
+<li><strong>Access and correct</strong>: On the "Profile / Memory" page and in "View Memory", view and edit your profile and every Toneo Memory item.</li>
+<li><strong>Delete</strong>: Delete Toneo Memory items one by one (deleted items will not be recorded again); delete saved chats in "Learning sources"; or use "Clear all Toneo Memory" to delete everything the Service has compiled and all saved chats (except what you entered or confirmed yourself).</li>
+<li><strong>Withdraw consent</strong>: With "Pause learning" on, the Service stops saving chats and updating Toneo Memory. Turning off Back Tap or deleting the Toneo shortcut stops screen capture. Turning off "Allow Full Access" stops the keyboard from using the network.</li>
+<li><strong>Delete everything</strong>: Uninstalling the app deletes all information stored on your device. Information in server logs (including chat text) is deleted automatically within 30 days.</li>
+</ol>
+<p>To exercise any other legal right or for any questions, contact us as described in Section 10.</p>
+<h2>6. Security</h2>
+<p>We use industry-standard measures to protect your personal information:</p>
+<ul>
+<li>All communication between the app and our server is encrypted with HTTPS.</li>
+<li>Server endpoints verify an app key and rate-limit requests per device to prevent abuse.</li>
+<li>Chat files saved on the device use iOS Data Protection and cannot be read while the device is locked.</li>
+</ul>
+<p>No internet environment is perfectly secure. If a security incident involving personal information occurs, we will notify you promptly as required by law.</p>
+<h2>7. Minors</h2>
+<p>The Service is intended only for users aged 18 or older. If you are under 18, please do not use the Service. We do not knowingly collect personal information from minors.</p>
+<h2>8. International transfers</h2>
+<p>Our servers and Google's servers may be located in the United States or other countries and regions. When you use "Read", reply generation or Toneo Memory, the information described in Section 1 is transferred to those locations for processing. We limit such transfers to what is necessary to provide the Service and apply the protections described in this Policy.</p>
+<h2>9. Changes to this Policy</h2>
+<p>We may update this Policy from time to time. The updated Policy will be posted on this page with a new effective date. If a change materially affects the purposes, methods or scope of processing, we will notify you prominently in the app.</p>
+<h2>10. Contact us</h2>
+<p>If you have any questions, comments or suggestions about this Policy, or wish to exercise your rights, contact us below. We will respond within 15 business days.</p>
+<table>
+<thead>
+<tr>
+<th>Developer</th>
+<th>Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jack Lyu</td>
+<td>qinzhelu8@gmail.com</td>
+</tr>
+<tr>
+<td>Yiqing Xie</td>
+<td>yiqingxie830@gmail.com</td>
+</tr>
+<tr>
+<td>Tim Li</td>
+<td>litiran2012@outlook.com</td>
+</tr>
+</tbody>
+</table></section>
+</main><script>
+function show(){var en=location.hash==='#en';document.getElementById('zh').hidden=en;document.getElementById('en').hidden=!en;
+document.getElementById('t-zh').className=en?'':'on';document.getElementById('t-en').className=en?'on':'';document.documentElement.lang=en?'en':'zh-CN'}
+addEventListener('hashchange',show);show();
+</script></body></html>
