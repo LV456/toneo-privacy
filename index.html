@@ -16,7 +16,7 @@ section[hidden]{display:none}
 </style></head><body><main>
 <nav><a href="#zh" id="t-zh">中文</a><a href="#en" id="t-en">English</a></nav>
 <section id="zh" lang="zh-CN"><h1>Toneo 隐私政策</h1>
-<p><strong>生效日期：2026 年 12 月 1 日</strong></p>
+<p><strong>生效日期：2026 年 12 月 14 日</strong></p>
 <h2>引言</h2>
 <p>本隐私政策（以下简称「本政策」）说明 Toneo（以下简称「我们」）在您使用 Toneo iOS 应用程序、Toneo 键盘扩展及实时活动（灵动岛与锁定屏幕）（以下合称「本服务」）时，如何收集、使用、传输、存储和保护您的个人信息，以及您所享有的相关权利。</p>
 <p>请您在使用本服务前仔细阅读并充分理解本政策。您开始使用或继续使用本服务，即表示您已阅读并同意本政策的全部内容。</p>
@@ -38,16 +38,16 @@ section[hidden]{display:none}
 </thead>
 <tbody>
 <tr>
-<td>屏幕截图</td>
-<td>您通过「轻点背面」触发「读取」时，截取当前屏幕</td>
-<td>识别聊天内容并生成摘要</td>
-<td>是。经压缩后传输至我们的服务器，并转交 Google Gemini 处理；截图不会存入您的相册</td>
+<td>聊天文字</td>
+<td>您通过「轻点背面」触发「读取」时，由 iOS 快捷指令「获取屏幕内容」读取当前屏幕上聊天 App 显示的文字（含发送人名称）；无法获取文字时，改为截取当前屏幕，并在您的设备上识别文字</td>
+<td>识别聊天内容，生成摘要；生成回复时作为上下文</td>
+<td>是，传输至我们的服务器，并转交 Google Gemini 处理</td>
 </tr>
 <tr>
-<td>聊天文字</td>
-<td>同上，由您的设备在本地识别</td>
-<td>生成摘要和回复时作为上下文</td>
-<td>是，随请求传输</td>
+<td>屏幕截图（仅在无法获取文字时）</td>
+<td>同上，仅当聊天 App 未向系统提供文字时</td>
+<td>识别聊天内容并生成摘要</td>
+<td>是。经压缩后传输至我们的服务器，并转交 Google Gemini 处理；截图不会存入您的相册</td>
 </tr>
 <tr>
 <td>指令内容</td>
@@ -144,7 +144,7 @@ section[hidden]{display:none}
 <ol>
 <li><strong>查阅与更正</strong>：在「个人信息 / 记忆」页面及「查看记忆」中，查看并修改您的个人资料和每一条 Toneo 记忆。</li>
 <li><strong>删除</strong>：逐条删除 Toneo 记忆，已删除的内容不会被再次记录；在「学习来源」中删除保存的聊天；或使用「清除全部 Toneo 记忆」，删除本服务整理的全部内容及保存的聊天（您自行填写或确认的内容除外）。</li>
-<li><strong>撤回同意</strong>：开启「暂停学习」后，本服务不再保存聊天内容或更新 Toneo 记忆；关闭「轻点背面」或删除 Toneo 快捷指令后，本服务不再截取屏幕；关闭「允许完全访问」后，键盘不再连接网络。</li>
+<li><strong>撤回同意</strong>：开启「暂停学习」后，本服务不再保存聊天内容或更新 Toneo 记忆；关闭「轻点背面」或删除 Toneo 快捷指令后，本服务不再读取屏幕内容；关闭「允许完全访问」后，键盘不再连接网络。</li>
 <li><strong>注销</strong>：卸载本应用即删除存储在设备上的全部信息。服务器日志中的信息（含聊天文字）将在 30 日内自动删除。</li>
 </ol>
 <p>如您需要行使其他法定权利或有任何疑问，请按第十条所列方式联系我们。</p>
@@ -187,7 +187,7 @@ section[hidden]{display:none}
 </tbody>
 </table></section>
 <section id="en" lang="en" hidden><h1>Toneo Privacy Policy</h1>
-<p><strong>Effective date: December 1, 2026</strong></p>
+<p><strong>Effective date: December 14, 2026</strong></p>
 <h2>Introduction</h2>
 <p>This Privacy Policy ("Policy") explains how Toneo ("we", "us") collects, uses, transfers, stores and protects your personal information when you use the Toneo iOS app, the Toneo keyboard extension and Live Activities (Dynamic Island and Lock Screen) (together, the "Service"), and the rights you have.</p>
 <p>Please read this Policy carefully before using the Service. By starting or continuing to use the Service, you confirm that you have read and agree to this Policy.</p>
@@ -209,16 +209,16 @@ section[hidden]{display:none}
 </thead>
 <tbody>
 <tr>
-<td>Screenshot</td>
-<td>When you trigger "Read" with Back Tap, the current screen is captured</td>
-<td>Recognize the chat and generate a summary</td>
-<td>Yes. It is compressed, sent to our server and passed to Google Gemini for processing. It is not saved to your photo library</td>
+<td>Chat text</td>
+<td>When you trigger "Read" with Back Tap, the iOS Shortcuts action "Get What's On Screen" reads the text the chat app shows on screen (including sender names). If no text is available, the current screen is captured instead and the text is recognized on your device</td>
+<td>Recognize the chat and generate a summary; context for replies</td>
+<td>Yes. Sent to our server and passed to Google Gemini for processing</td>
 </tr>
 <tr>
-<td>Chat text</td>
-<td>Same as above, recognized locally on your device</td>
-<td>Context for summaries and replies</td>
-<td>Yes, sent with the request</td>
+<td>Screenshot (only when no text is available)</td>
+<td>Same as above, only when the chat app does not provide its text to the system</td>
+<td>Recognize the chat and generate a summary</td>
+<td>Yes. It is compressed, sent to our server and passed to Google Gemini for processing. It is not saved to your photo library</td>
 </tr>
 <tr>
 <td>Instructions</td>
@@ -315,7 +315,7 @@ section[hidden]{display:none}
 <ol>
 <li><strong>Access and correct</strong>: On the "Profile / Memory" page and in "View Memory", view and edit your profile and every Toneo Memory item.</li>
 <li><strong>Delete</strong>: Delete Toneo Memory items one by one (deleted items will not be recorded again); delete saved chats in "Learning sources"; or use "Clear all Toneo Memory" to delete everything the Service has compiled and all saved chats (except what you entered or confirmed yourself).</li>
-<li><strong>Withdraw consent</strong>: With "Pause learning" on, the Service stops saving chats and updating Toneo Memory. Turning off Back Tap or deleting the Toneo shortcut stops screen capture. Turning off "Allow Full Access" stops the keyboard from using the network.</li>
+<li><strong>Withdraw consent</strong>: With "Pause learning" on, the Service stops saving chats and updating Toneo Memory. Turning off Back Tap or deleting the Toneo shortcut stops screen reading. Turning off "Allow Full Access" stops the keyboard from using the network.</li>
 <li><strong>Delete everything</strong>: Uninstalling the app deletes all information stored on your device. Information in server logs (including chat text) is deleted automatically within 30 days.</li>
 </ol>
 <p>To exercise any other legal right or for any questions, contact us as described in Section 10.</p>
